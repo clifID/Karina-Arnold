@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f5ed">
+  <meta name="description" content="Invitación digital de Karina y Arnold.">
+  <title>Karina & Arnold | Revelación de género</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main id="invitation">
+  <section class="page intro-page" id="introPage" aria-label="Introducción">
+    <div class="intro-stage">
+      <img class="intro-title" src="assets/intro-titulo.png" alt="Estás cordialmente invitado a...">
+      <button class="intro-envelope" id="openInvitation" type="button" aria-label="Abrir el sobre y ver la invitación">
+        <img src="assets/intro-sobre-pinguino.webp" alt="">
+      </button>
+      <img class="intro-instruction" src="assets/intro-instruccion.png" alt="Abre tocando el sobre">
+      <span class="intro-sparkle sparkle-a" aria-hidden="true"></span>
+      <span class="intro-sparkle sparkle-b" aria-hidden="true"></span>
+    </div>
+  </section>
+
+  <section class="page part-a-page" id="partAPage" aria-label="Parte A: Revelación de género" hidden>
+    <div class="part-a-stage">
+      <img class="snowflakes" src="assets/A-copos.png" alt="" aria-hidden="true">
+      <img class="a-title" src="assets/A-titulo.png" alt="Revelación de género">
+      <p class="couple-names">KARINA <span>&amp;</span> ARNOLD</p>
+
+      <img class="cloud cloud-left" src="assets/A-nube-izquierda.webp" alt="" aria-hidden="true">
+      <img class="cloud cloud-center" src="assets/A-nube-centro.webp" alt="" aria-hidden="true">
+      <img class="cloud cloud-right" src="assets/A-nube-derecha.webp" alt="" aria-hidden="true">
+
+      <div class="envelope-composition" aria-label="Sobre con fotografías de Karina y Arnold">
+        <img class="envelope-back" src="assets/A-sobre-fondo.webp" alt="" aria-hidden="true">
+        <img class="couple-photos" src="assets/A-fotos.webp" alt="Fotografías de Karina y Arnold">
+        <img class="envelope-front" src="assets/A-sobre-frontal.webp" alt="" aria-hidden="true">
+      </div>
+
+      <img class="penguin penguin-boy" src="assets/A-pinguino-nino.webp" alt="Pingüino con ropa deportiva verde">
+      <img class="penguin penguin-girl" src="assets/A-pinguino-nina.webp" alt="Pingüina con vestido y bicicleta">
+
+      <button class="nav-hit nav-previous" id="previousPage" type="button" aria-label="Anterior: volver a la introducción"></button>
+      <button class="nav-hit nav-next" id="nextPage" type="button" aria-label="Siguiente: continuar a la próxima parte"></button>
+    </div>
+  </section>
+
+
+  <section class="page part-b-page" id="partBPage" aria-label="Parte B: Código de vestimenta y dinámica de presentes" hidden>
+    <div class="part-b-stage">
+      <img class="b-element b1" src="assets/B1-nubes-copos.png" alt="" aria-hidden="true">
+      <img class="b-element b2" src="assets/B2-codigo-vestimenta.png" alt="Código de vestimenta">
+      <img class="b-element b3" src="assets/B3-colores.png" alt="Colores: verde olivo, crema y blanco">
+      <img class="b-element b4" src="assets/B4-colores-similares.png" alt="Puedes acompañarnos con colores similares">
+      <img class="b-element b5" src="assets/B5-dinamica-presentes.webp" alt="Dinámica de presentes">
+      <img class="b-element b6" src="assets/B6-regalo-mujer.png" alt="Si crees que es mujer, pañitos húmedos WaterWipes">
+      <img class="b-element b7" src="assets/B7-regalo-hombre.png" alt="Si crees que es hombre, pañales Huggies Dermacare o cualquier talla">
+      <img class="b-element b8" src="assets/B8-recomendacion.png" alt="Los presentes son una recomendación">
+      <button class="nav-hit nav-previous" id="previousFromB" type="button" aria-label="Anterior: volver a la Parte A"></button>
+      <button class="nav-hit nav-next" id="nextFromB" type="button" aria-label="Siguiente: continuar a la Parte C"></button>
+    </div>
+  </section>
+
+
+  <section class="page part-c-page" id="partCPage" aria-label="Parte C: fecha, cuenta regresiva y ubicación" hidden>
+    <div class="part-c-stage">
+      <img class="c-element c1" src="assets/C1-guirnalda.png" alt="" aria-hidden="true">
+      <img class="c-element c2" src="assets/C2-texto-invitacion.png" alt="Acompáñanos a celebrar y conocer si es niño o niña">
+      <img class="c-element c3" src="assets/C3-pinguino-globo-verde.webp" alt="" aria-hidden="true">
+      <img class="c-element c4" src="assets/C4-pinguino-globo-crema.webp" alt="" aria-hidden="true">
+      <img class="c-element c5" src="assets/C5-fecha-banner.webp" alt="Día de la Revelación de Género">
+      <img class="c-element c6" src="assets/C6-fecha-evento.png" alt="Domingo 27 de diciembre, 2:00 p. m.">
+      <img class="c-element c7" src="assets/C7-cuenta-regresiva-titulo.png" alt="¿Cuánto falta?">
+      <div class="countdown" id="countdown" role="timer" aria-live="off" aria-label="Cuenta regresiva para el evento">
+        <div class="countdown-unit"><span id="countDays">--</span><small>DÍAS</small></div>
+        <div class="countdown-unit"><span id="countHours">--</span><small>HORAS</small></div>
+        <div class="countdown-unit"><span id="countMinutes">--</span><small>MIN</small></div>
+        <div class="countdown-unit"><span id="countSeconds">--</span><small>SEG</small></div>
+      </div>
+      <img class="c-element c8" src="assets/C8-ubicacion-banner.webp" alt="¿Dónde y cómo llegar?">
+      <img class="c-element c9" src="assets/C9-direccion.png" alt="Av. José Pardo 486, Miraflores, Lima">
+      <a class="c10-map-link" href="https://maps.app.goo.gl/s7swaWoqg1qCbfRj8" target="_blank" rel="noopener noreferrer" aria-label="Abrir ubicación en Google Maps">
+        <img class="c-element c10" src="assets/C10-google-maps.webp" alt="Abrir Google Maps">
+      </a>
+      <button class="nav-hit nav-previous" id="previousFromC" type="button" aria-label="Anterior: volver a la Parte B"></button>
+      <button class="nav-hit nav-next" id="nextFromC" type="button" aria-label="Siguiente: continuar a la Parte D"></button>
+    </div>
+  </section>
+
+  <section class="page part-d-page" id="partDPage" aria-label="Parte D: confirma tu asistencia e itinerario" hidden>
+    <div class="part-d-stage">
+      <img class="d-element d1" src="assets/D1-confirmacion.webp" alt="Confirma tu asistencia">
+      <form class="rsvp-card" id="rsvpForm">
+        <label class="form-label" for="guestName">Tu nombre:</label>
+        <input class="guest-input" id="guestName" name="nombre" type="text" maxlength="100" autocomplete="name" required>
+
+        <fieldset class="choice-group attendance-group">
+          <legend>Asistirás:</legend>
+          <label class="choice-row"><input type="radio" name="asistencia" value="Sí, ahí estaré" required><span class="choice-option yes-option">Sí! ahí estaré!</span></label>
+          <label class="choice-row"><input type="radio" name="asistencia" value="No podré asistir"><span class="choice-option no-option">No podré asistir</span></label>
+        </fieldset>
+
+        <fieldset class="choice-group prediction-group">
+          <legend>¿Crees que será?:</legend>
+          <label class="choice-row"><input type="radio" name="prediccion" value="Hombre" required><span class="choice-option boy-option">Hombre</span></label>
+          <label class="choice-row"><input type="radio" name="prediccion" value="Mujer" required><span class="choice-option girl-option">Mujer</span></label>
+        </fieldset>
+
+        <div class="guest-count-wrap">
+          <label class="form-label" for="guestCount">Número de acompañantes:</label>
+          <div class="guest-stepper">
+            <button type="button" id="guestMinus" aria-label="Disminuir acompañantes">−</button>
+            <output id="guestCountDisplay" for="guestCount">1</output>
+            <input type="hidden" id="guestCount" name="acompanantes" value="1">
+            <button type="button" id="guestPlus" aria-label="Aumentar acompañantes">+</button>
+          </div>
+        </div>
+
+        <button class="send-rsvp" type="submit" id="sendRsvp">ENVIAR</button>
+        <p class="form-note" id="formNote" aria-live="polite"></p>
+      </form>
+
+      <img class="d-element d2" src="assets/D2-itinerario.webp" alt="Itinerario de actividades">
+      <img class="d-element d3" src="assets/D3-itinerario.webp" alt="Itinerario: recepción y bienvenida; predicciones y mensajes para el bebé; compartir y refrigerio; gran revelación del género; fotografías y despedida.">
+      <button class="nav-hit nav-previous" id="previousFromD" type="button" aria-label="Anterior: volver a la Parte C"></button>
+      <button class="nav-hit nav-next" id="nextFromD" type="button" aria-label="Siguiente: volver al inicio"></button>
+    </div>
+  </section>
+
+  <div class="rsvp-modal" id="rsvpModal" role="dialog" aria-modal="true" aria-labelledby="rsvpModalTitle" hidden>
+    <div class="rsvp-modal-card">
+      <div class="modal-check" aria-hidden="true">✓</div>
+      <h2 id="rsvpModalTitle">¡Gracias por confirmar!</h2>
+      <p id="rsvpModalMessage">Tu respuesta fue enviada correctamente.</p>
+      <button type="button" id="closeRsvpModal">Continuar</button>
+    </div>
+  </div>
+</main>
+<script src="js/main.js"></script>
+</body>
+</html>
