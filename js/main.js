@@ -18,7 +18,19 @@ function showPage(page) {
   if (page === partCPage) updateCountdown();
 }
 
-document.getElementById('openInvitation').addEventListener('click', () => showPage(partAPage));
+
+document.getElementById('openInvitation').addEventListener('click', () => {
+    const backgroundMusic = document.getElementById('backgroundMusic');
+
+    backgroundMusic.volume = 0.35;
+
+    backgroundMusic.play().catch(error => {
+        console.log('No se pudo iniciar la música:', error);
+    });
+
+    showPage(partAPage);
+});
+
 document.getElementById('previousPage').addEventListener('click', () => showPage(introPage));
 document.getElementById('nextPage').addEventListener('click', () => showPage(partBPage));
 document.getElementById('previousFromB').addEventListener('click', () => showPage(partAPage));
